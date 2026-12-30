@@ -1,0 +1,58 @@
+faster-whisper==1.2.1
+supertonic==1.3.1
+[0;93m2026-12-30 20:36:02.279398296 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 26 files:   0%|          | 0/26 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 26 files:  15%|█▌        | 4/26 [00:00<00:00, 29.00it/s]Fetching 26 files:  31%|███       | 8/26 [00:00<00:00, 26.58it/s]Fetching 26 files:  81%|████████  | 21/26 [00:00<00:00, 61.95it/s]Fetching 26 files: 100%|██████████| 26/26 [00:02<00:00,  9.26it/s]
+SIG (text: 'str', voice_style: 'Style', total_steps: 'int' = 8, speed: 'float' = 1.05, max_chunk_length: 'Optional[int]' = None, silence_duration: 'float' = 0.3, lang: 'Optional[str]' = None, verbose: 'bool' = False) -> 'tuple[np.ndarray, np.ndarray]'
+HLASY ['F1', 'F2', 'F3', 'F4', 'F5', 'M1', 'M2', 'M3', 'M4', 'M5']
+F1 0 0.25  Vítej v rodiné kapele.
+F1 1 0.33  Palets Day na C, ukazovák na D a prostředník na E, kdou hezky vedle sebe.
+F1 2 0.18  Zahraju ti dva tony, když je druhý víš zmáčkně šipku nahoru, když je níž zmáčkně šipku dolů.
+F1 3 0.13  Volk jde za ovečkou. Zahraj ton, který vidíš na cedulce a volk uteče kousek dál.
+F1 4 0.0  Výborně, tyhle noty už znáš?
+F2 0 0.25  Vítej v rodiné kapele.
+F2 1 0.27  Palec Dejnace, ukazovák na D a prostředník na E, jdou hezky vedle sebe.
+F2 2 0.06  Zahraju ti dva tony, když je druhý víš zmáčkní šipku nahoru, když je níž zmáčkní šipku dolů.
+F2 3 0.07  Vlk d za ovečkou. Zahraj ton, který vidíš na cedulce a vlk uteče kousek dál.
+F2 4 0.0  Výborně, tyhle noty už znáš.
+F3 0 0.25  Vítej v rodiné kapele.
+F3 1 0.33  Palec Day na C, ukazová knadé a prostředník na E, jdou hezky vedle sebe.
+F3 2 0.29  Zahrajo tě dva tony, když je druhý víš zmáčkně šipku nahoru, když je níž zmáčkně šipku dolů.
+F3 3 0.2  Vylky dé za ovečkou. Zahraj ton, který vidíš na cedulce a vylk uteče kousek dál.
+F3 4 0.0  Výborně, tyhle noty už znáš.
+F4 0 0.25  Vítej v rodiné Kapele.
+F4 1 0.33  Palet zdej na C, ukazovák na D a prostředník na E.  Idou hezky vedle sebe.
+F4 2 0.06  Zahraju ti dva tony, když je druhý víš zmáčkní šipku nahoru, když je níž zmáčkní šipku dolů.
+F4 3 0.33  Vylk jde za ovečkou. Zahraj ton, který vidíš na cedulce a vylk utečekou se k dál.
+F4 4 0.0  Výborně tyhle noty už znáš.
+F5 0 0.25  Vítej v rodiné kapele.
+F5 1 0.2  Palec Day na C, ukazovák na D a prostředník na E, jdou hezky vedle sebe.
+F5 2 0.18  Zahraju ti dva tony, když je druhý víš zmáčkně šipku nahoru, když je níž zmáčkně šipku dolů.
+F5 3 0.0  Vlk jde za ovečkou, zahraj tón, který vidíš na cedulce a vlk uteče kousek dál.
+F5 4 0.0  Výborně, tyhle noty už znáš.
+M1 0 0.25  Vítej v rodiné Kapele.
+M1 1 0.2  Palec D na C. Ukazovák na D a prostředník na E. Jdou hezky vedle sebe.
+M1 2 0.06  Zahraju ti dva tony, když je druhý víž, zmáčkní šipku nahoru, když je níž, zmáčkní šipku dolů.
+M1 3 0.2  Vylk, kde za ovečkou, zahraj ton, který vidíš na cedulce, a vylk, uteče kousek dál.
+M1 4 0.0  Výborně, tyhle noty už znáš.
+M2 0 0.25  Vítej v rodiné kapele.
+M2 1 0.27  Palec D na C, ukazovák na D a prostředník na E. Idou hezky vedle sebe.
+M2 2 0.06  Zahraju ti dva tony, když je druhý víš zmáčkní šipku nahoru, když je níž zmáčkní šipku dolů.
+M2 3 0.33  Volk jde za ovečkou, zahraj ton, který vidíš na cedulce a volk utečekou se k dál.
+M2 4 0.0  Výborně, tyhle noty už znáš.
+M3 0 0.25  Vítej v rodiné kapele.
+M3 1 0.27  Palet zdej na C, ukazovák na D a prostředník na E.  Jdou hezky vedle sebe.
+M3 2 0.18  Zahraju ti dva tony, když je druhý víš zmáčkně šipku nahoru, když je níž zmáčkně šipku dolů.
+M3 3 0.13  Vylk jde za ovečkou. Zahraj ton, který vidíš na cedulce a vylk uteče kousek dál.
+M3 4 0.0  Výborně, tyhle noty už znáš.
+M4 0 0.25  Vítej v rodiné kapele.
+M4 1 0.33  Palec Deina C, ukazovák na D a prostředník na E. Idou hezky vedle sebe.
+M4 2 0.18  Zahraju ti dva tony, když je druhý víž zmáčkně šipku nahoru, když je níž zmáčkně šipku dolů.
+M4 3 0.13  Válk jde za ovečkou, zahraj tón, který vidíš na cedulce, a válk uteče kousek dál.
+M4 4 0.0  Výborně tyhle noty už znáš.
+M5 0 0.25  Vítej v rodiné kapele.
+M5 1 0.33  Palet zdej na C, ukazovák na D a prostředník na E. Idou hezky vedle sebe.
+M5 2 0.18  Zahraju ti dva tony, když je druhý víš zmáčkně šipku nahoru, když je níž zmáčkně šipku dolů.
+M5 3 0.13  Vylk jde za ovečkou, zahraj ton, který vidíš na cedulce a vylk uteče kousek dál.
+M5 4 0.0  Výborně tyhle noty už znáš.
+{'F1': [0.25, 0.33, 0.18, 0.13, 0.0], 'F2': [0.25, 0.27, 0.06, 0.07, 0.0], 'F3': [0.25, 0.33, 0.29, 0.2, 0.0], 'F4': [0.25, 0.33, 0.06, 0.33, 0.0], 'F5': [0.25, 0.2, 0.18, 0.0, 0.0], 'M1': [0.25, 0.2, 0.06, 0.2, 0.0], 'M2': [0.25, 0.27, 0.06, 0.33, 0.0], 'M3': [0.25, 0.27, 0.18, 0.13, 0.0], 'M4': [0.25, 0.33, 0.18, 0.13, 0.0], 'M5': [0.25, 0.33, 0.18, 0.13, 0.0]}
