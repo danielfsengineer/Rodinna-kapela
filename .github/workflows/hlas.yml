@@ -1,0 +1,28 @@
+name: Namluvit pokyny
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/hlas/**", ".github/workflows/hlas.yml"]
+permissions:
+  contents: write
+concurrency: hlas
+jobs:
+  hlas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q "piper-tts==1.3.0"
+      - run: python -m piper.download_voices cs_CZ-jirka-medium
+      - run: python tools/hlas/namluv.py
+      - name: Ulozit nahravky
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A hlas
+          git diff --cached --quiet || (git commit -qm "Namluvené pokyny" && git pull --rebase -q && git push)
