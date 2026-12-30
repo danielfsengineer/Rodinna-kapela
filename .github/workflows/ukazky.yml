@@ -1,0 +1,23 @@
+name: Ukazky hlasu
+on:
+  push:
+    branches: [ukazky]
+    paths: ["tools/hlas/ukazky.py", ".github/workflows/ukazky.yml"]
+permissions:
+  contents: write
+jobs:
+  ukazky:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q supertonic faster-whisper
+      - run: pip freeze | grep -i "supertonic\|whisper" > /tmp/v.txt; python tools/hlas/ukazky.py 2>&1 | tee /tmp/log.txt; mkdir -p ukazky; cat /tmp/v.txt /tmp/log.txt > ukazky/log.txt
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A ukazky && git commit -qm "Ukázky hlasů" && git push
