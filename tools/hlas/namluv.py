@@ -53,3 +53,4 @@ for key, text in T.items():
     made += 1
 json.dump(stav, open(STAV, "w"), ensure_ascii=False, indent=0)
 print("nove:", made, "celkem:", len(T), "ke kontrole:", len(stav["chyby"]))
+
